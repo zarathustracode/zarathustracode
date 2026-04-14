@@ -26,4 +26,11 @@ Open to roles in Switzerland (Bern / Basel region).
 
 ---
 
+## Research
+
+- **Publication** — *Structural plasticity driven by task performance leads to criticality signatures in neuronal avalanches*, PLOS Computational Biology (2022). I contributed the mathematical analysis. → [paper](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009836) · [code](https://github.com/juliavg/engram_structural_plasticity)
+- M.Sc. Physics, University of Freiburg.
+
+---
+
 *Actively interviewing — Switzerland (Bern, Basel G-permit) · DACH remote considered.*
