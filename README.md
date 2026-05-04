@@ -15,6 +15,8 @@ Open to roles in Switzerland (Bern / Basel region).
 
 | Repo | Stack | What it is |
 |------|-------|------------|
+| [**civitas**](https://github.com/zarathustracode/civitas) | Rust · Axum/Tokio/SQLx · PostgreSQL | Open-source direct-democracy platform with optional per-topic delegation, pure voting logic, and AGPL governance model. |
+| [**geopulse**](https://github.com/zarathustracode/geopulse) | ASP.NET Core · React/TypeScript · MapLibre · Docker | Full-stack GIS prototype for reviewing infrastructure defects on an interactive map with ML-assisted detection. |
 | [**maritime-erp**](https://github.com/zarathustracode/maritime-erp) | ASP.NET Core 8 · EF Core · Hangfire · Postgres | Freight forwarding & ship agency backend: PDA, vessel ops, customs, carrier integrations. |
 | [**calendar-pm-app**](https://github.com/zarathustracode/calendar-pm-app) | ASP.NET Core 8 + Angular 16 · EF Core/MySQL · JWT | Calendar + project management: teams, customers, tasks, resources. |
 | [**identity-server-jwt**](https://github.com/zarathustracode/identity-server-jwt) | ASP.NET Core 8 · ASP.NET Identity · MySQL · JWT | Minimal identity server with JWT bearer auth. |
